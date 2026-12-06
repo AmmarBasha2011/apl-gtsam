@@ -1,0 +1,20 @@
+{
+  "name": "gtsam",
+  "package": "gtsam",
+  "version": "1.0.0",
+  "title": "مكتبة gtsam — مكتبة gtsam للغة APL للغة APL",
+  "description": "مكتبة gtsam للغة APL. كلمات عربية للغة APL تلف حزمة gtsam.",
+  "entry": "gtsam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gtsam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gtsam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gtsam"
+}
