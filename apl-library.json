@@ -3,7 +3,7 @@
  "package": "gtsam",
  "version": "1.0.0",
  "title": "مكتبة gtsam للغة APL",
- "description": "مكتبة gtsam للغة APL. كلمات عربية للغة APL تلف حزمة gtsam.",
+ "description": "تقدير المواقع والخرائط الآني بأسماء عربية: النقاط ثنائية وثلاثية الأبعاد والممهّدات.",
  "entry": "gtsam_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
